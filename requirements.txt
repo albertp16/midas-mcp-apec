@@ -1,0 +1,6 @@
+# Needed only by the drawing-extraction, capture and BIM-reference scripts.
+# The core build scripts use the Python standard library.
+numpy
+PyMuPDF
+Pillow
+matplotlib

@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "apec-mcp-verify": {
+      "command": "C:\\path\\to\\Python\\Scripts\\apec-mcp-verify.exe",
+      "args": [],
+      "env": {
+        "MIDAS_BASE_URL": "https://moa-engineers.midasit.com:443/gen",
+        "MIDAS_MAPI_KEY": "YOUR_MIDAS_MAPI_KEY",
+        "APEC_LOG_DIR": "C:\\path\\to\\run-logs"
+      }
+    }
+  }
+}

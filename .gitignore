@@ -1,0 +1,37 @@
+# MIDAS API key lives in these: never commit
+.mcp.json
+claude_desktop_config*.json
+.env
+.env.*
+
+# Claude Code local settings and worktrees
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# MIDAS models and analysis output
+*.mgb
+*.mgbx
+*.XOUT
+*.OUT
+*.ANL
+
+# Working files the scripts write or expect beside them
+/scripts/model.json
+/scripts/model_v5.json
+/scripts/model_v5_pre.json
+/scripts/clean_model*.json
+/scripts/seismic_summary.json
+/scripts/floor_load_summary.json
+/scripts/line_load_totals.json
+/scripts/memb_rule.json
+/scripts/captures/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store

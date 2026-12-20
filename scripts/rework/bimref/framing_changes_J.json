@@ -1,0 +1,6 @@
+[
+ "1. New ground-floor column at C / 11 (x 6.10, y 4.30), level 0 to the second floor, under the grid 11 girder: W18x50, web along grid 11, girder continuous over it (green on sheet 2).",
+ "2. New beam on the grid 7 line (y 12.43), second floor, from x 7.70 (S) to x 16.00 (G), pinned to the five north-south beams it meets (green on sheet 2).",
+ "3. Grid 8 (y 8.40), second floor: the girder from C runs through F to the column at G as one member, pinned at the two columns.",
+ "    The member on F (x 14.50) is cut at it: two pinned spans, 11 to 8 and 8 to 6, framing into the girder from each side."
+]

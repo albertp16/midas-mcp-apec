@@ -1,0 +1,50 @@
+[
+ {
+  "o": "V",
+  "c": 1690,
+  "a": 22634,
+  "b": 25790,
+  "sect": "W6X20",
+  "note": "PW-2 wall beam under hatch (ST-04 tag W6X20)"
+ },
+ {
+  "o": "V",
+  "c": 89,
+  "a": 18446,
+  "b": 22634,
+  "sect": "W18X40",
+  "note": "grid A under PW-1 hatch (ST-04 tag W18X40)"
+ },
+ {
+  "o": "H",
+  "c": 22634,
+  "a": 89,
+  "b": 1801,
+  "sect": "W18X71",
+  "note": "grid 2 A->PW-2 under PW-1 hatch (continuation)"
+ },
+ {
+  "o": "V",
+  "c": 15996,
+  "a": 110,
+  "b": 17866,
+  "sect": null,
+  "note": "grid J below grid 5 under PW-1 hatch (tags from sheet)"
+ },
+ {
+  "o": "V",
+  "c": 2100,
+  "a": 110,
+  "b": 2072,
+  "sect": "BU675x200",
+  "note": "grid B bottom under PW-1 hatch, continuation of BU675x200"
+ },
+ {
+  "o": "H",
+  "c": 2065,
+  "a": 89,
+  "b": 2100,
+  "sect": "W6X20",
+  "note": "bottom-left A->B under PW-1 hatch (ST-04 tag W6X20)"
+ }
+]
