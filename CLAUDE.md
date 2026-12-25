@@ -100,6 +100,7 @@ and keep Lr/W combos as a separate design envelope (see `docs/mapi/LCOM-GEN.md`)
 | Point springs (soil) | `/db/NSPR` | [SPRING.md](docs/mapi/SPRING.md) (kN/m per node, linear takes tension; soil pressure = modulus × settlement) |
 | Section stiffness factors | `/db/SECF` | [SECTION.md](docs/mapi/SECTION.md) (a section added by `PUT` gets none; DB shapes go in `SECT_BEFORE.SECT_I`) |
 | Analysis & results | `/doc/ANAL`, `/post/TABLE` | [ANALYSIS.md](docs/mapi/ANALYSIS.md) |
+| Pushover: API limits and window steps | hinge types, `/db/PHGE`, `/db/POLC`, `/db/POGD`, run, curve | [PUSHOVER-API-VS-WINDOW.md](docs/mapi/PUSHOVER-API-VS-WINDOW.md) (**read before a pushover**: what the API cannot do, the window commands used instead, and the calls that close the program) |
 
 ## 5. Current project: JB Dumaguete Sibulan
 
