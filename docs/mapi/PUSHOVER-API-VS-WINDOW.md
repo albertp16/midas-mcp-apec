@@ -33,7 +33,7 @@ The scripts named here (`gui.py`, `run_po.py`, `build_pmm.py`) and the error log
 | Assign fibre hinges to columns | `PUT /db/PHGE` with a fibre type closes the program | Text import of `*HINGE-ASSIGN`, or the dialog, command 36362 |
 | Run the pushover | No endpoint | `POST /doc/ANAL`, then command 36372 by window message (`pushover/run_po.py`); the record is `<model>.XPUH` |
 | Pushover curve | No table: every `/post/TABLE` type tried answers "error creating utbl" | Window, command 36390: choose the case (combo 6481), Base Shear vs Displacement (6461), White (6359), Draw (6504, twice with a wait). Text Output (6327) writes `<model>.txt` beside the model |
-| Hinge status, deformed shape of a pushover | `POST /view/RESULTGRAPHIC` with case type `PO` closes the program | Program window only (results ribbon). Not automated yet |
+| Hinge status of a pushover | `POST /view/RESULTGRAPHIC` with case type `PO` closes the program | Read `<model>.PLDFX1` beside the model: a text record of the plastic deformation of every hinge (element, step, component, end). `pushover/hinge_status.py` classifies it against the IO / LS / CP limits |
 | Fibre section results | No endpoint | Window, command 37580. Results exist only for the fibres listed in `*FIBER-DIVISION` line 2 (`bMONITOR`, eight fibre numbers): all zero there gives "Zero" in the window |
 | Picture of a dialog (hinge data, curve, fibre division) | `/view/CAPTURE` takes the model view only | `gui.py <pid> shot <hwnd> <file>` |
 | Static seismic and wind data | `/db/SEIS`, `/db/WIND` reject every write | Story loads by `/db/CNLD` (see `docs/mapi/SEISMIC-WIND.md`) |
@@ -54,6 +54,7 @@ The scripts named here (`gui.py`, `run_po.py`, `build_pmm.py`) and the error log
 Numbers 36373 to 36389 and 36391 to 36394, other than the two above, opened nothing.
 
 ## Traps
+- **Case names and results can be in different orders.** In a run of several cases the curve window showed one case's curve under another case's name, and the solver record numbers the cases without names. Run one case per model when the direction matters.
 - Negative pushes: a positive target displacement pushes the same way whatever the sign of the mode scale factor. Give the negative case a negative `MASTERMAXDISP`.
 - The curve window and its text output have data only for cases that ran to the last step.
 - After a run in which a case ends diverged the program can freeze while it loads the results: run only the cases wanted.
